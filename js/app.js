@@ -76,7 +76,10 @@
     root.lang = currentLang;
     document.title = t('appTitle');
     document.querySelectorAll('[data-i18n]').forEach(function (el) {
-      el.textContent = t(el.dataset.i18n);
+      // Keep the text from index.html when a key is missing, so an old cached
+      // script cannot blank a new card.
+      var value = t(el.dataset.i18n);
+      if (value !== undefined) el.textContent = value;
     });
     updateFlags();
     updateThemeButton();
