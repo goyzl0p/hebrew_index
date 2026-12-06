@@ -17,8 +17,8 @@
       wordsDesc: 'Обучение, словарь и проверка в обе стороны',
       pronounsName: 'Местоимения',
       pronounsDesc: 'Формы с предлогами, роли и фразы',
-      newProjectName: 'Новый проект',
-      newProjectDesc: 'Скоро здесь появится ссылка',
+      readingName: 'Чтение',
+      readingDesc: 'Скорость чтения, транслитерация и разбор ошибок',
       footer: 'Локальные офлайн-тренажёры · прогресс хранится в браузере',
       themeDark: 'Тёмная тема',
       themeLight: 'Светлая тема'
@@ -32,8 +32,8 @@
       wordsDesc: 'Learning, dictionary and two-way review',
       pronounsName: 'Pronouns',
       pronounsDesc: 'Prepositional forms, roles and phrases',
-      newProjectName: 'New project',
-      newProjectDesc: 'A link will appear here soon',
+      readingName: 'Reading',
+      readingDesc: 'Reading speed, transliteration and mistake review',
       footer: 'Local offline trainers · progress is stored in your browser',
       themeDark: 'Dark theme',
       themeLight: 'Light theme'
