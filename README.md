@@ -2,9 +2,7 @@
 
 A home page with cards for the Hebrew trainers.
 
-[Open](https://goyzl0p.github.io/hebrew_index/) · [Русская версия](README_RU.md)
-
-<img src="screenshot.png" width="320" alt="Home page">
+[Open](https://goyzl0p.github.io/hebrew_index/)
 
 ## What is inside
 
