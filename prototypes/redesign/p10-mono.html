@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>עברית · minimal mono</title>
+<link rel="stylesheet" href="base.css">
+<style>
+  body { background: #f7f7f5; color: #111; }
+  .shell { max-width: 560px; margin: 0 auto; padding: 28px 18px 40px; min-height: 100vh; }
+  .top { display: flex; justify-content: space-between; font-family: 'IBM Plex Mono', monospace; font-size: 9px; letter-spacing: .16em; text-transform: uppercase; color: #777; }
+  .word { margin: 20px 0 14px; font-family: 'Heebo', sans-serif; font-size: clamp(92px, 28vw, 126px); font-weight: 700; line-height: .78; letter-spacing: -.03em; }
+  .rule { height: 1px; background: #111; }
+  .list { margin-top: 0; }
+  .row { position: relative; display: grid; grid-template-columns: 28px 1fr auto; gap: 12px; align-items: baseline; min-height: 68px; padding: 16px 2px; border-bottom: 1px solid #dcdcd6; transition: background .15s, color .15s, padding-left .2s; }
+  .row:active, .row:hover { background: #2b6cff; color: #fff; padding-left: 10px; }
+  .row:active .n, .row:hover .n { color: #cfe0ff; }
+  .n { font-family: 'IBM Plex Mono', monospace; font-size: 9px; color: #777; }
+  .name { font-size: clamp(21px, 3.8vw, 26px); font-weight: 800; letter-spacing: -.02em; }
+  .arrow { font-family: 'IBM Plex Mono', monospace; font-size: 12px; }
+  .foot { margin-top: 20px; font-family: 'IBM Plex Mono', monospace; font-size: 9px; letter-spacing: .16em; text-transform: uppercase; color: #777; }
+  @media (min-width: 720px) { body { padding: 30px 0; } .shell { min-height: auto; } }
+</style>
+</head>
+<body>
+<div class="shell">
+  <div class="top"><span>Hebrew · modules</span><span>04</span></div>
+  <div class="word heb">עברית</div>
+  <div class="rule"></div>
+  <main class="list">
+    <a class="row" href="https://goyzl0p.github.io/alphabet_trainer/"><span class="n">01</span><span class="name">Алфавит</span><span class="arrow">→</span></a>
+    <a class="row" href="https://goyzl0p.github.io/hebrew_words/"><span class="n">02</span><span class="name">576 слов</span><span class="arrow">→</span></a>
+    <a class="row" href="https://goyzl0p.github.io/pronouns_trainer/"><span class="n">03</span><span class="name">Местоимения</span><span class="arrow">→</span></a>
+    <a class="row" href="https://goyzl0p.github.io/hebrew_reading/"><span class="n">04</span><span class="name">Чтение</span><span class="arrow">→</span></a>
+  </main>
+  <footer class="foot">Офлайн · без сборки</footer>
+</div>
+</body>
+</html>

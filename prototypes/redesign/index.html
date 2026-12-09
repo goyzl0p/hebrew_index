@@ -3,43 +3,44 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>עברית · cultural prototypes</title>
+<title>עברית · product variants</title>
 <link rel="stylesheet" href="base.css">
 <style>
-  body { background: #101319; color: #f0e6d2; }
-  .wrap { max-width: 520px; margin: 0 auto; padding: 34px 18px 44px; min-height: 100vh; }
-  .kicker { font-family: 'IBM Plex Mono', monospace; font-size: 9px; letter-spacing: .22em; text-transform: uppercase; color: #8a7d68; }
-  h1 { margin: 10px 0 8px; font-family: 'Cardo', serif; font-size: clamp(72px, 22vw, 110px); font-weight: 400; line-height: .8; color: #f0e6d2; }
-  .lead { color: #a99a84; font-size: 13px; line-height: 1.6; margin: 0 0 20px; }
-  .list { display: flex; flex-direction: column; border-top: 1px solid #3a3026; }
-  .item { display: grid; grid-template-columns: 26px 1fr auto auto; gap: 10px; align-items: baseline; padding: 15px 2px; border-bottom: 1px solid #3a3026; }
-  .item:active .name, .item:hover .name { color: #d8b06a; }
-  .num { font-family: 'IBM Plex Mono', monospace; font-size: 9px; color: #8a7d68; }
-  .name { font-size: 18px; font-weight: 600; }
-  .tag { font-family: 'IBM Plex Mono', monospace; font-size: 8px; letter-spacing: .1em; text-transform: uppercase; color: #8a7d68; }
-  .arrow { font-family: 'Cardo', serif; color: #d8b06a; }
-  .foot { margin-top: 20px; font-family: 'IBM Plex Mono', monospace; font-size: 9px; letter-spacing: .16em; text-transform: uppercase; color: #8a7d68; }
-  @media (min-width: 700px) { body { padding: 30px 0; } .wrap { min-height: auto; } }
+  body { background: #eef1f5; color: #0f1720; }
+  .wrap { max-width: 560px; margin: 0 auto; padding: 26px 16px 40px; min-height: 100vh; }
+  .kicker { font-family: 'IBM Plex Mono', monospace; font-size: 9px; letter-spacing: .18em; text-transform: uppercase; color: #7b8794; }
+  h1 { margin: 10px 0 6px; font-family: 'Heebo', sans-serif; font-size: clamp(68px, 20vw, 96px); font-weight: 700; line-height: .82; letter-spacing: -.03em; }
+  .lead { font-size: 12px; color: #7b8794; line-height: 1.5; margin: 0 0 6px; }
+  .base { display: inline-block; margin-bottom: 18px; font-family: 'IBM Plex Mono', monospace; font-size: 9px; letter-spacing: .12em; text-transform: uppercase; color: #2b6cff; }
+  .list { display: flex; flex-direction: column; border-top: 1px solid rgba(15,23,32,.12); }
+  .item { display: grid; grid-template-columns: 26px 1fr auto; gap: 10px; align-items: baseline; padding: 15px 2px; border-bottom: 1px solid rgba(15,23,32,.1); }
+  .item:active .name, .item:hover .name { color: #2b6cff; }
+  .num { font-family: 'IBM Plex Mono', monospace; font-size: 9px; color: #7b8794; }
+  .name { font-size: 18px; font-weight: 700; transition: color .2s; }
+  .arrow { color: #2b6cff; }
+  .foot { margin-top: 20px; font-family: 'IBM Plex Mono', monospace; font-size: 9px; letter-spacing: .14em; text-transform: uppercase; color: #7b8794; }
+  @media (min-width: 720px) { body { padding: 30px 0; } .wrap { min-height: auto; } }
 </style>
 </head>
 <body>
 <div class="wrap">
-  <div class="kicker">Hebrew · Trainers</div>
+  <div class="kicker">Hebrew · modules</div>
   <h1 class="heb">עברית</h1>
-  <p class="lead">Десять вариантов главной: иудаизм, Израиль, еврейская Америка, израильский хайтек. Сначала мобильный вид.</p>
+  <p class="lead">Десять вариантов на базе Product. Мобильный вид сначала.</p>
+  <a class="base" href="h10-product.html">← база: h10 Product</a>
   <div class="list">
-    <a class="item" href="h01-shabbat.html"><span class="num">01</span><span class="name">Shabbat</span><span class="tag">Judaism</span><span class="arrow">→</span></a>
-    <a class="item" href="h02-papercut.html"><span class="num">02</span><span class="name">Papercut</span><span class="tag">Judaism</span><span class="arrow">→</span></a>
-    <a class="item" href="h03-glass.html"><span class="num">03</span><span class="name">Stained glass</span><span class="tag">Judaism</span><span class="arrow">→</span></a>
-    <a class="item" href="h04-whitecity.html"><span class="num">04</span><span class="name">White City</span><span class="tag">Israel</span><span class="arrow">→</span></a>
-    <a class="item" href="h05-mediterranean.html"><span class="num">05</span><span class="name">Mediterranean</span><span class="tag">Israel</span><span class="arrow">→</span></a>
-    <a class="item" href="h06-negev.html"><span class="num">06</span><span class="name">Negev</span><span class="tag">Israel</span><span class="arrow">→</span></a>
-    <a class="item" href="h07-deli.html"><span class="num">07</span><span class="name">Deli</span><span class="tag">America</span><span class="arrow">→</span></a>
-    <a class="item" href="h08-brownstone.html"><span class="num">08</span><span class="name">Brownstone</span><span class="tag">America</span><span class="arrow">→</span></a>
-    <a class="item" href="h09-startup.html"><span class="num">09</span><span class="name">Startup</span><span class="tag">Hi-tech</span><span class="arrow">→</span></a>
-    <a class="item" href="h10-product.html"><span class="num">10</span><span class="name">Product</span><span class="tag">Hi-tech</span><span class="arrow">→</span></a>
+    <a class="item" href="p01-bento.html"><span class="num">01</span><span class="name">Bento</span><span class="arrow">→</span></a>
+    <a class="item" href="p02-glass.html"><span class="num">02</span><span class="name">Glass</span><span class="arrow">→</span></a>
+    <a class="item" href="p03-dark.html"><span class="num">03</span><span class="name">Dark product</span><span class="arrow">→</span></a>
+    <a class="item" href="p04-editorial.html"><span class="num">04</span><span class="name">Editorial</span><span class="arrow">→</span></a>
+    <a class="item" href="p05-ios.html"><span class="num">05</span><span class="name">iOS</span><span class="arrow">→</span></a>
+    <a class="item" href="p06-bento-dark.html"><span class="num">06</span><span class="name">Bento dark</span><span class="arrow">→</span></a>
+    <a class="item" href="p07-colorblock.html"><span class="num">07</span><span class="name">Color block</span><span class="arrow">→</span></a>
+    <a class="item" href="p08-layers.html"><span class="num">08</span><span class="name">Layers</span><span class="arrow">→</span></a>
+    <a class="item" href="p09-mesh.html"><span class="num">09</span><span class="name">Motion mesh</span><span class="arrow">→</span></a>
+    <a class="item" href="p10-mono.html"><span class="num">10</span><span class="name">Minimal mono</span><span class="arrow">→</span></a>
   </div>
-  <div class="foot">4 тренажёра · офлайн</div>
+  <div class="foot">4 модуля · офлайн</div>
 </div>
 </body>
 </html>
