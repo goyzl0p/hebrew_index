@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>עברית · large title</title>
+<link rel="stylesheet" href="base.css">
+<style>
+  body { background: #f2f2f7; color: #000; font-family: -apple-system, 'SF Pro Text', 'Manrope', sans-serif; }
+  .shell { max-width: 480px; margin: 0 auto; padding: 18px 16px 96px; min-height: 100vh; }
+  .status { display: flex; justify-content: space-between; font-family: 'IBM Plex Mono', monospace; font-size: 9px; color: #8e8e93; }
+  .large { margin: 14px 0 4px; font-family: 'Heebo', sans-serif; font-size: clamp(82px, 26vw, 104px); font-weight: 700; line-height: .82; letter-spacing: -.03em; animation: rise .6s ease both; }
+  .sub { font-size: 13px; color: #8e8e93; margin-bottom: 18px; animation: rise .6s .05s ease both; }
+  .group { background: #fff; border-radius: 16px; overflow: hidden; }
+  .row { display: flex; align-items: center; gap: 12px; min-height: 58px; padding: 9px 14px; border-bottom: 1px solid #e5e5ea; transition: background .15s, transform .15s; animation: rise .5s both; animation-delay: calc(var(--i) * .06s + .1s); }
+  .row:last-child { border-bottom: 0; }
+  .row:active, .row:hover { background: #f2f2f7; transform: scale(.995); }
+  .row:hover .chev { transform: translateX(2px); }
+  .icon { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 9px; background: #eaf2ff; color: #007aff; font-family: 'Cardo', serif; font-size: 19px; flex: 0 0 auto; }
+  .name { font-size: 15px; font-weight: 600; }
+  .n { display: block; font-family: 'IBM Plex Mono', monospace; font-size: 8px; color: #8e8e93; }
+  .chev { margin-left: auto; color: #c7c7cc; font-size: 18px; transition: transform .2s; }
+  .tabbar { position: sticky; bottom: 10px; display: flex; justify-content: space-around; align-items: center; margin-top: 20px; padding: 8px 4px; border-radius: 20px; background: rgba(255,255,255,.82); border: 1px solid rgba(0,0,0,.05); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); }
+  .tabbar span { font-family: 'Cardo', serif; font-size: 19px; color: #b0b4bc; transition: transform .2s, color .2s; }
+  .tabbar span.on { color: #007aff; transform: translateY(-1px); }
+  @keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+  @media (min-width: 720px) { body { padding: 30px 0; } .shell { min-height: auto; background: #fff; border-radius: 30px; padding: 20px 18px 24px; box-shadow: 0 30px 70px rgba(0,0,0,.1); } .tabbar { position: static; } }
+</style>
+</head>
+<body>
+<div class="shell">
+  <div class="status"><span>Hebrew</span><span>04</span></div>
+  <div class="large heb">עברית</div>
+  <div class="sub">Четыре модуля.</div>
+  <main class="group">
+    <a class="row" style="--i:0" href="https://goyzl0p.github.io/alphabet_trainer/"><span class="icon heb">א</span><span><span class="name">Алфавит</span><span class="n">01</span></span><span class="chev">›</span></a>
+    <a class="row" style="--i:1" href="https://goyzl0p.github.io/hebrew_words/"><span class="icon heb">ב</span><span><span class="name">576 слов</span><span class="n">02</span></span><span class="chev">›</span></a>
+    <a class="row" style="--i:2" href="https://goyzl0p.github.io/pronouns_trainer/"><span class="icon heb">ה</span><span><span class="name">Местоимения</span><span class="n">03</span></span><span class="chev">›</span></a>
+    <a class="row" style="--i:3" href="https://goyzl0p.github.io/hebrew_reading/"><span class="icon heb">ק</span><span><span class="name">Чтение</span><span class="n">04</span></span><span class="chev">›</span></a>
+  </main>
+  <div class="tabbar"><span class="on">א</span><span>ב</span><span>ה</span><span>ק</span></div>
+</div>
+</body>
+</html>

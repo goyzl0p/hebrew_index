@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>עברית · settings</title>
+<link rel="stylesheet" href="base.css">
+<style>
+  body { background: #f2f2f7; color: #000; font-family: -apple-system, 'SF Pro Text', 'Manrope', sans-serif; transition: background .3s, color .3s; }
+  body.dark { background: #000; color: #fff; }
+  .shell { max-width: 480px; margin: 0 auto; padding: 16px 16px 40px; min-height: 100vh; }
+  .status { display: flex; justify-content: space-between; font-family: 'IBM Plex Mono', monospace; font-size: 9px; color: #8e8e93; }
+  .search { display: flex; align-items: center; gap: 6px; margin-top: 12px; padding: 8px 10px; border-radius: 10px; background: #e3e3e8; color: #8e8e93; font-size: 14px; animation: rise .5s both; }
+  body.dark .search { background: #1c1c1e; }
+  .profile { display: flex; align-items: center; gap: 12px; margin-top: 14px; padding: 12px 14px; border-radius: 16px; background: #fff; animation: rise .5s .05s both; }
+  body.dark .profile { background: #1c1c1e; }
+  .avatar { width: 48px; height: 48px; border-radius: 50%; background: linear-gradient(135deg, #007aff, #5e5ce6); display: grid; place-items: center; font-family: 'Cardo', serif; font-size: 24px; color: #fff; }
+  .profile b { display: block; font-size: 16px; }
+  .profile span { font-size: 12px; color: #8e8e93; }
+  .group { margin-top: 16px; border-radius: 16px; background: #fff; overflow: hidden; animation: rise .5s .1s both; }
+  body.dark .group { background: #1c1c1e; }
+  .row { display: flex; align-items: center; gap: 12px; min-height: 52px; padding: 8px 14px; border-bottom: 1px solid #e5e5ea; transition: background .15s; }
+  body.dark .row { border-color: #2c2c2e; }
+  .row:last-child { border-bottom: 0; }
+  .row:active, .row:hover { background: #f2f2f7; }
+  body.dark .row:active, body.dark .row:hover { background: #2c2c2e; }
+  .icon { width: 30px; height: 30px; border-radius: 8px; display: grid; place-items: center; font-family: 'Cardo', serif; font-size: 17px; color: #fff; }
+  .i1 { background: #007aff; } .i2 { background: #30b0c7; } .i3 { background: #ff9f0a; } .i4 { background: #bf5af2; }
+  .name { font-size: 15px; }
+  .chev { margin-left: auto; color: #c7c7cc; font-size: 18px; }
+  .switch { margin-left: auto; width: 42px; height: 26px; border-radius: 999px; background: #e3e3e8; position: relative; cursor: pointer; transition: background .2s; }
+  .switch.on { background: #30d158; }
+  .switch::after { content: ''; position: absolute; top: 2px; left: 2px; width: 22px; height: 22px; border-radius: 50%; background: #fff; box-shadow: 0 1px 2px rgba(0,0,0,.2); transition: transform .2s; }
+  .switch.on::after { transform: translateX(16px); }
+  .section { margin-top: 18px; font-family: 'IBM Plex Mono', monospace; font-size: 8px; letter-spacing: .14em; text-transform: uppercase; color: #8e8e93; padding-left: 14px; }
+  @keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+  @media (min-width: 720px) { body { padding: 30px 0; } .shell { min-height: auto; background: #fff; border-radius: 30px; padding: 20px 18px 24px; box-shadow: 0 30px 70px rgba(0,0,0,.1); } body.dark .shell { background: #1c1c1e; } }
+</style>
+</head>
+<body>
+<div class="shell">
+  <div class="status"><span>Настройки</span><span>04</span></div>
+  <div class="search">⌕ Поиск</div>
+  <div class="profile"><span class="avatar heb">ע</span><span><b>עברית</b><span>4 модуля</span></span></div>
+  <div class="section">Модули</div>
+  <div class="group">
+    <a class="row" href="https://goyzl0p.github.io/alphabet_trainer/"><span class="icon i1 heb">א</span><span class="name">Алфавит</span><span class="chev">›</span></a>
+    <a class="row" href="https://goyzl0p.github.io/hebrew_words/"><span class="icon i2 heb">ב</span><span class="name">576 слов</span><span class="chev">›</span></a>
+    <a class="row" href="https://goyzl0p.github.io/pronouns_trainer/"><span class="icon i3 heb">ה</span><span class="name">Местоимения</span><span class="chev">›</span></a>
+    <a class="row" href="https://goyzl0p.github.io/hebrew_reading/"><span class="icon i4 heb">ק</span><span class="name">Чтение</span><span class="chev">›</span></a>
+  </div>
+  <div class="section">Вид</div>
+  <div class="group">
+    <div class="row"><span class="name">Тёмная тема</span><span class="switch" id="theme"></span></div>
+    <div class="row"><span class="name">Звук</span><span class="switch on"></span></div>
+  </div>
+</div>
+<script>
+  document.getElementById('theme').addEventListener('click', function () {
+    this.classList.toggle('on');
+    document.body.classList.toggle('dark');
+  });
+</script>
+</body>
+</html>

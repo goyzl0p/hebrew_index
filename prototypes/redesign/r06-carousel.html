@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>עברית · carousel</title>
+<link rel="stylesheet" href="base.css">
+<style>
+  body { background: #f2f2f7; color: #000; font-family: -apple-system, 'SF Pro Text', 'Manrope', sans-serif; }
+  .shell { max-width: 480px; margin: 0 auto; padding: 18px 0 40px; min-height: 100vh; }
+  .pad { padding: 0 16px; }
+  .status { display: flex; justify-content: space-between; font-family: 'IBM Plex Mono', monospace; font-size: 9px; color: #8e8e93; }
+  .large { margin: 14px 0 6px; font-family: 'Heebo', sans-serif; font-size: clamp(78px, 24vw, 98px); font-weight: 700; line-height: .82; letter-spacing: -.03em; animation: rise .5s both; }
+  .sub { font-size: 13px; color: #8e8e93; margin-bottom: 16px; animation: rise .5s .05s both; }
+  .rail { display: flex; gap: 12px; overflow-x: auto; padding: 4px 16px 10px; scroll-snap-type: x mandatory; scrollbar-width: none; }
+  .rail::-webkit-scrollbar { display: none; }
+  .card { flex: 0 0 78%; scroll-snap-align: center; min-height: 210px; border-radius: 26px; padding: 18px; color: #fff; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 18px 36px rgba(0,0,0,.16); transition: transform .2s; }
+  .card:active { transform: scale(.98); }
+  .c1 { background: linear-gradient(135deg, #007aff, #5e5ce6); }
+  .c2 { background: linear-gradient(135deg, #30b0c7, #30d158); }
+  .c3 { background: linear-gradient(135deg, #ff9f0a, #ff375f); }
+  .c4 { background: linear-gradient(135deg, #bf5af2, #5e5ce6); }
+  .icon { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 14px; background: rgba(255,255,255,.2); font-family: 'Cardo', serif; font-size: 24px; }
+  .card .name { font-size: 28px; font-weight: 700; letter-spacing: -.02em; }
+  .card .n { font-family: 'IBM Plex Mono', monospace; font-size: 9px; opacity: .75; }
+  .dots { display: flex; justify-content: center; gap: 6px; margin: 10px 0 16px; }
+  .dot { width: 6px; height: 6px; border-radius: 50%; background: #c7c7cc; transition: width .2s, background .2s; }
+  .dot.on { width: 18px; border-radius: 3px; background: #007aff; }
+  .group { margin: 0 16px; border-radius: 16px; background: #fff; overflow: hidden; }
+  .row { display: flex; align-items: center; gap: 12px; min-height: 54px; padding: 8px 14px; border-bottom: 1px solid #e5e5ea; }
+  .row:last-child { border-bottom: 0; }
+  .row .mini { width: 30px; height: 30px; border-radius: 8px; background: #eaf2ff; color: #007aff; display: grid; place-items: center; font-family: 'Cardo', serif; font-size: 16px; }
+  .row .name { font-size: 14px; }
+  .row .n { margin-left: auto; font-family: 'IBM Plex Mono', monospace; font-size: 8px; color: #8e8e93; }
+  @keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+  @media (min-width: 720px) { body { padding: 30px 0; } .shell { min-height: auto; background: #fff; border-radius: 30px; padding: 20px 0 24px; box-shadow: 0 30px 70px rgba(0,0,0,.1); } .card { flex-basis: 42%; } }
+</style>
+</head>
+<body>
+<div class="shell">
+  <div class="pad"><div class="status"><span>Hebrew</span><span>04</span></div><div class="large heb">עברית</div><div class="sub">Четыре модуля.</div></div>
+  <div class="rail" id="rail">
+    <a class="card c1" href="https://goyzl0p.github.io/alphabet_trainer/"><span class="icon heb">א</span><span><span class="name">Алфавит</span><span class="n">01</span></span></a>
+    <a class="card c2" href="https://goyzl0p.github.io/hebrew_words/"><span class="icon heb">ב</span><span><span class="name">576 слов</span><span class="n">02</span></span></a>
+    <a class="card c3" href="https://goyzl0p.github.io/pronouns_trainer/"><span class="icon heb">ה</span><span><span class="name">Местоимения</span><span class="n">03</span></span></a>
+    <a class="card c4" href="https://goyzl0p.github.io/hebrew_reading/"><span class="icon heb">ק</span><span><span class="name">Чтение</span><span class="n">04</span></span></a>
+  </div>
+  <div class="dots" id="dots"><span class="dot on"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span></div>
+  <main class="group">
+    <a class="row" href="https://goyzl0p.github.io/alphabet_trainer/"><span class="mini heb">א</span><span class="name">Алфавит</span><span class="n">01</span></a>
+    <a class="row" href="https://goyzl0p.github.io/hebrew_words/"><span class="mini heb">ב</span><span class="name">576 слов</span><span class="n">02</span></a>
+    <a class="row" href="https://goyzl0p.github.io/pronouns_trainer/"><span class="mini heb">ה</span><span class="name">Местоимения</span><span class="n">03</span></a>
+    <a class="row" href="https://goyzl0p.github.io/hebrew_reading/"><span class="mini heb">ק</span><span class="name">Чтение</span><span class="n">04</span></a>
+  </main>
+</div>
+<script>
+  const rail = document.getElementById('rail');
+  const dots = [...document.querySelectorAll('#dots .dot')];
+  rail.addEventListener('scroll', () => {
+    const i = Math.round(rail.scrollLeft / (rail.scrollWidth / dots.length));
+    dots.forEach((d, j) => d.classList.toggle('on', j === i));
+  }, { passive: true });
+</script>
+</body>
+</html>
