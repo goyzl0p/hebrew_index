@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>עברית · magazine</title>
+<link rel="stylesheet" href="base.css">
+<style>
+  body { background: #f5efe4; color: #1c1a17; }
+  .marquee { overflow: hidden; border-bottom: 1px solid #d9cbb5; }
+  .marquee div { display: inline-block; white-space: nowrap; padding: 7px 0; font-size: 10px; font-weight: 800; letter-spacing: .22em; text-transform: uppercase; color: #2d7d8c; animation: ticker 26s linear infinite; }
+  .paper { max-width: 980px; margin: 0 auto; padding: 32px 26px 64px; }
+  .mast { display: flex; align-items: flex-end; justify-content: space-between; gap: 20px; padding-bottom: 18px; border-bottom: 1px solid #1c1a17; }
+  .kicker { color: #2d7d8c; font-size: 10px; font-weight: 800; letter-spacing: .24em; text-transform: uppercase; }
+  .word { margin-top: 6px; font-size: clamp(76px, 13vw, 120px); line-height: .76; color: #1c1a17; }
+  .meta { text-align: right; font-size: 10px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: #8a7d68; line-height: 2; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 18px; }
+  .art { padding: 16px 0 0; border-top: 4px solid #1c1a17; transition: border-color .2s; }
+  .art:hover { border-color: #2d7d8c; }
+  .art .n { font-size: 10px; font-weight: 800; letter-spacing: .16em; color: #2d7d8c; }
+  .art .name { display: block; margin-top: 10px; font-family: 'Playfair Display', Georgia, serif; font-size: clamp(25px, 3.6vw, 34px); font-weight: 700; line-height: 1.05; }
+  .art .arrow { display: inline-block; margin-top: 14px; font-family: 'Cardo', serif; font-size: 18px; color: #c8654d; transition: transform .2s; }
+  .art:hover .arrow { transform: translateX(5px); }
+  .foot { margin-top: 26px; font-size: 10px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: #8a7d68; }
+  @keyframes ticker { to { transform: translateX(-50%); } }
+  @media (max-width: 640px) { .paper { padding: 22px 14px 48px; } .grid { grid-template-columns: 1fr; } .mast { flex-direction: column; align-items: flex-start; } .meta { text-align: left; } }
+</style>
+</head>
+<body>
+<div class="marquee"><div>ИВРИТ &nbsp;·&nbsp; АЛФАВИТ &nbsp;·&nbsp; 576 СЛОВ &nbsp;·&nbsp; МЕСТОИМЕНИЯ &nbsp;·&nbsp; ЧТЕНИЕ &nbsp;·&nbsp; ИВРИТ &nbsp;·&nbsp; АЛФАВИТ &nbsp;·&nbsp; 576 СЛОВ &nbsp;·&nbsp; МЕСТОИМЕНИЯ &nbsp;·&nbsp; ЧТЕНИЕ &nbsp;·&nbsp;</div></div>
+<div class="paper">
+  <header class="mast">
+    <div>
+      <div class="kicker">Журнал тренажёров</div>
+      <div class="word heb">עברית</div>
+    </div>
+    <div class="meta">Выпуск № 4<br>4 тренажёра<br>офлайн</div>
+  </header>
+  <main class="grid">
+    <a class="art" href="https://goyzl0p.github.io/alphabet_trainer/"><span class="n">01</span><span class="name">Алфавит</span><span class="arrow">→</span></a>
+    <a class="art" href="https://goyzl0p.github.io/hebrew_words/"><span class="n">02</span><span class="name">576 слов</span><span class="arrow">→</span></a>
+    <a class="art" href="https://goyzl0p.github.io/pronouns_trainer/"><span class="n">03</span><span class="name">Местоимения</span><span class="arrow">→</span></a>
+    <a class="art" href="https://goyzl0p.github.io/hebrew_reading/"><span class="n">04</span><span class="name">Чтение</span><span class="arrow">→</span></a>
+  </main>
+  <footer class="foot">Выбери, что тренировать</footer>
+</div>
+</body>
+</html>

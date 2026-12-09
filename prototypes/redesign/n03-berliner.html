@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>עברית · berliner</title>
+<link rel="stylesheet" href="base.css">
+<style>
+  body { background: #f2eee3; color: #1a1a1a; }
+  .paper { max-width: 960px; margin: 0 auto; padding: 36px 28px 64px; }
+  .mast { display: grid; grid-template-columns: 290px 1fr; gap: 26px; align-items: end; padding-bottom: 14px; border-bottom: 2px solid #1a1a1a; }
+  .word { font-size: clamp(64px, 9vw, 96px); line-height: .78; color: #1a1a1a; }
+  .right { text-align: right; }
+  .kicker { color: #2d7d8c; font-size: 10px; font-weight: 800; letter-spacing: .22em; text-transform: uppercase; }
+  .meta { margin-top: 6px; font-size: 11px; color: #6a5a45; letter-spacing: .06em; }
+  .rule { display: flex; justify-content: space-between; gap: 12px; margin-top: 8px; padding-top: 7px; border-top: 1px solid #1a1a1a; font-size: 10px; letter-spacing: .12em; text-transform: uppercase; }
+  .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 0 42px; margin-top: 16px; border-left: 1px solid #cfc3ab; }
+  .item { display: grid; grid-template-columns: 32px 1fr auto; gap: 10px; align-items: baseline; padding: 18px 0 18px 18px; border-bottom: 1px solid #cfc3ab; transition: color .2s; }
+  .item:hover { color: #2d7d8c; }
+  .item:hover .name { text-decoration: underline; text-underline-offset: 4px; }
+  .num { font-family: 'IBM Plex Mono', monospace; font-size: 11px; color: #6a5a45; }
+  .name { font-family: 'Playfair Display', Georgia, serif; font-size: clamp(20px, 2.6vw, 27px); font-weight: 700; line-height: 1.1; }
+  .arrow { font-family: 'Cardo', serif; font-size: 18px; color: #2d7d8c; }
+  .foot { margin-top: 20px; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: #6a5a45; }
+  @media (max-width: 680px) {
+    .paper { padding: 24px 16px 48px; }
+    .mast { grid-template-columns: 1fr; gap: 8px; }
+    .right { text-align: left; }
+    .cols { grid-template-columns: 1fr; border-left: none; }
+    .item { padding-left: 0; }
+  }
+</style>
+</head>
+<body>
+<div class="paper">
+  <header class="mast">
+    <div class="word heb">עברית</div>
+    <div class="right">
+      <div class="kicker">Тренажёры иврита</div>
+      <div class="meta">4 тренажёра · офлайн</div>
+      <div class="rule"><span>Выпуск № 4</span><span>Берлинер</span></div>
+    </div>
+  </header>
+  <main class="cols">
+    <a class="item" href="https://goyzl0p.github.io/alphabet_trainer/"><span class="num">01</span><span class="name">Алфавит</span><span class="arrow">→</span></a>
+    <a class="item" href="https://goyzl0p.github.io/hebrew_words/"><span class="num">02</span><span class="name">576 слов</span><span class="arrow">→</span></a>
+    <a class="item" href="https://goyzl0p.github.io/pronouns_trainer/"><span class="num">03</span><span class="name">Местоимения</span><span class="arrow">→</span></a>
+    <a class="item" href="https://goyzl0p.github.io/hebrew_reading/"><span class="num">04</span><span class="name">Чтение</span><span class="arrow">→</span></a>
+  </main>
+  <footer class="foot">Выбери, что тренировать</footer>
+</div>
+</body>
+</html>

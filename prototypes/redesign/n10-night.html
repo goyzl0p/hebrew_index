@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>עברית · night edition</title>
+<link rel="stylesheet" href="base.css">
+<style>
+  body { background: radial-gradient(90% 60% at 50% 0%, #1d1813 0%, #12100d 60%); color: #efe4d3; }
+  .paper { max-width: 900px; margin: 0 auto; padding: 38px 28px 64px; }
+  .mast { text-align: center; }
+  .badge { display: inline-block; padding: 6px 10px; border: 1px solid #e0a45e; color: #e0a45e; font-size: 9px; font-weight: 800; letter-spacing: .24em; text-transform: uppercase; }
+  .word { margin: 12px 0 10px; font-size: clamp(78px, 14vw, 126px); line-height: .76; color: #efe4d3; }
+  .rule { display: flex; justify-content: space-between; gap: 10px; border-top: 3px double #3a2f22; border-bottom: 1px solid #3a2f22; padding: 7px 0; font-size: 10px; letter-spacing: .16em; text-transform: uppercase; color: #a99a84; }
+  .cols { column-count: 2; column-gap: 44px; column-rule: 1px solid #3a2f22; margin-top: 16px; }
+  .item { display: grid; grid-template-columns: 30px 1fr auto; gap: 10px; align-items: baseline; padding: 20px 0; border-bottom: 1px solid #3a2f22; break-inside: avoid; transition: color .2s; }
+  .item:hover { color: #e0a45e; }
+  .item:hover .name { text-decoration: underline; text-underline-offset: 4px; }
+  .num { font-family: 'Cardo', serif; font-size: 14px; color: #a99a84; }
+  .name { font-family: 'Playfair Display', Georgia, serif; font-size: clamp(22px, 3vw, 30px); font-weight: 700; }
+  .arrow { font-family: 'Cardo', serif; font-size: 18px; color: #e0a45e; }
+  .foot { margin-top: 22px; text-align: center; font-size: 10px; letter-spacing: .18em; text-transform: uppercase; color: #a99a84; }
+  @media (max-width: 600px) { .paper { padding: 26px 16px 48px; } .cols { column-count: 1; column-rule: none; } .rule { flex-direction: column; align-items: center; gap: 4px; } }
+</style>
+</head>
+<body>
+<div class="paper">
+  <header class="mast">
+    <span class="badge">Ночной выпуск</span>
+    <div class="word heb">עברית</div>
+    <div class="rule"><span>4 тренажёра</span><span>Офлайн</span><span>Выпуск № 4</span></div>
+  </header>
+  <main class="cols">
+    <a class="item" href="https://goyzl0p.github.io/alphabet_trainer/"><span class="num">01</span><span class="name">Алфавит</span><span class="arrow">→</span></a>
+    <a class="item" href="https://goyzl0p.github.io/hebrew_words/"><span class="num">02</span><span class="name">576 слов</span><span class="arrow">→</span></a>
+    <a class="item" href="https://goyzl0p.github.io/pronouns_trainer/"><span class="num">03</span><span class="name">Местоимения</span><span class="arrow">→</span></a>
+    <a class="item" href="https://goyzl0p.github.io/hebrew_reading/"><span class="num">04</span><span class="name">Чтение</span><span class="arrow">→</span></a>
+  </main>
+  <footer class="foot">Выбери, что тренировать</footer>
+</div>
+</body>
+</html>
