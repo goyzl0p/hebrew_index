@@ -114,16 +114,20 @@
 
   var items = Array.prototype.slice.call(document.querySelectorAll('.item'));
   if (items.length) {
-    items.forEach(function (el) { el.classList.add('pre'); });
+    var show = function (el) { el.classList.add('in'); };
     if ('IntersectionObserver' in window) {
       var io = new IntersectionObserver(function (entries) {
         entries.forEach(function (e) {
           if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
         });
-      }, { threshold: 0.2 });
-      items.forEach(function (el) { io.observe(el); });
+      }, { threshold: 0.01 });
+      requestAnimationFrame(function () {
+        items.forEach(function (el) { io.observe(el); });
+      });
     } else {
-      items.forEach(function (el) { el.classList.add('in'); });
+      requestAnimationFrame(function () {
+        items.forEach(show);
+      });
     }
   }
 

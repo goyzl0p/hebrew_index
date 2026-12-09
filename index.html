@@ -9,6 +9,7 @@
 <title>Иврит · Тренажёры</title>
 <link rel="preload" href="fonts/FrankRuhl-hebrew.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/Rubik-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.classList.add('js');</script>
 <script>
 (function(){var t=null;try{t=localStorage.getItem('hebrew_theme_v1');}catch(e){}if(t!=='dark'&&t!=='light'){t=(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';}document.documentElement.setAttribute('data-theme',t);})();
 </script>
@@ -20,14 +21,14 @@
     <div class="topbar">
       <div class="tools">
         <div class="lang-switch" id="lang-switch" role="group" aria-label="Language / Язык">
-          <button class="flag-btn" type="button" data-lang="ru" title="Русский" aria-label="Русский"><span aria-hidden="true">🇷🇺</span></button>
-          <button class="flag-btn" type="button" data-lang="en" title="English" aria-label="English"><span aria-hidden="true">🇺🇸</span></button>
+          <button class="flag-btn" type="button" data-lang="ru" title="Русский" aria-label="Русский"><span>RU</span></button>
+          <button class="flag-btn" type="button" data-lang="en" title="English" aria-label="English"><span>US</span></button>
         </div>
         <button class="theme-btn" id="btn-theme" type="button" title="Тёмная тема" aria-label="Тёмная тема">🌙</button>
       </div>
       <div class="squares" aria-hidden="true"><i></i><i></i><i></i></div>
     </div>
-    <div class="word heb">עברית</div>
+    <div class="word heb" dir="rtl">עברית</div>
     <div class="subtitle" data-i18n="subtitle">Тренажёры</div>
     <div class="rule"></div>
   </div>

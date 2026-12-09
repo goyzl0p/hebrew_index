@@ -44,13 +44,13 @@
 :root {
   color-scheme: light;
   --bg: #f4efe6;
-  --card: #fffaf3;
+  --card: #ffffff;
   --text: #111;
   --muted: #6a5a45;
   --accent: #e4572e;
   --accent2: #1f6f8b;
   --border: #d8cdb9;
-  --band-bg: rgba(255, 255, 255, .24);
+  --band-bg: #f7f5f1;
   --shadow: 0 30px 70px rgba(0, 0, 0, .12);
 }
 
@@ -63,7 +63,7 @@ html[data-theme="dark"] {
   --accent: #e08a6a;
   --accent2: #6fb8c2;
   --border: #483b2d;
-  --band-bg: rgba(255, 255, 255, .03);
+  --band-bg: #14100d;
   --shadow: 0 30px 70px rgba(0, 0, 0, .5);
 }
 
@@ -89,11 +89,14 @@ body {
   padding: 18px 0 40px;
   min-height: 100vh;
   min-height: 100dvh;
+  background: var(--card);
 }
 
 .head { padding: 0 16px; }
 
 .topbar {
+  position: relative;
+  z-index: 3;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -115,15 +118,18 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 15px;
-  line-height: 1;
-  font-family: "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif;
-  opacity: .4;
+  font-family: 'Rubik', sans-serif;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .08em;
+  color: var(--muted);
+  opacity: .45;
   transition: opacity .2s, border-color .2s, box-shadow .2s, transform .15s;
 }
 .flag-btn:active { transform: scale(.94); }
 .flag-btn.active {
   opacity: 1;
+  color: var(--accent);
   border-color: var(--accent);
   box-shadow: 0 0 0 2px rgba(228, 87, 46, .14);
 }
@@ -160,10 +166,13 @@ body {
   line-height: .82;
   letter-spacing: -.03em;
   color: var(--text);
+  text-align: right;
+  pointer-events: none;
   animation: rise .7s cubic-bezier(.22,1,.36,1) both;
 }
 
 .subtitle {
+  text-align: right;
   font-size: 13px;
   color: var(--muted);
   margin-bottom: 12px;
@@ -181,20 +190,20 @@ body {
 .track {
   display: flex;
   width: max-content;
-  animation: marquee 24s linear infinite;
+  will-change: transform;
+  transform: translate3d(0, 0, 0);
+  animation: marquee 30s linear infinite;
 }
 
 .track span {
   display: block;
   padding: 10px 28px 10px 0;
   font-family: 'Frank Ruhl Libre', serif;
+  flex: 0 0 auto;
   font-size: 26px;
   line-height: 1.25;
   white-space: nowrap;
-  background: linear-gradient(90deg, var(--accent), var(--accent2));
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
+  color: var(--accent);
 }
 
 .list { border-top: 1px solid var(--text); }
@@ -210,20 +219,20 @@ body {
   text-decoration: none;
 }
 
-.item.pre {
+html.js .item {
   opacity: 0;
   transform: translate3d(0, 22px, 0);
+  transition:
+    opacity .8s cubic-bezier(.22, 1, .36, 1),
+    transform .8s cubic-bezier(.22, 1, .36, 1);
+  transition-delay: calc(var(--i) * 80ms);
   will-change: opacity, transform;
   backface-visibility: hidden;
 }
 
-.item.in {
+html.js .item.in {
   opacity: 1;
   transform: translate3d(0, 0, 0);
-  transition:
-    opacity .7s cubic-bezier(.22, 1, .36, 1),
-    transform .7s cubic-bezier(.22, 1, .36, 1);
-  transition-delay: calc(var(--i) * 70ms);
 }
 
 .icon {
@@ -274,12 +283,4 @@ body {
     border-radius: 30px;
     box-shadow: var(--shadow);
   }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .track { animation: none; }
-  .squares i { animation: none; }
-  .word { animation: none; }
-  .item.pre { opacity: 1; transform: none; }
-  .item.in { transition: none; }
 }
