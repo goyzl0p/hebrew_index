@@ -63,7 +63,7 @@ html[data-theme="dark"] {
   --accent: #e08a6a;
   --accent2: #6fb8c2;
   --border: #483b2d;
-  --band-bg: #14100d;
+  --band-bg: #f4efe6;
   --shadow: 0 30px 70px rgba(0, 0, 0, .5);
 }
 
@@ -203,7 +203,7 @@ body {
   font-size: 26px;
   line-height: 1.25;
   white-space: nowrap;
-  color: var(--accent);
+  color: #000;
 }
 
 .list { border-top: 1px solid var(--text); }
@@ -272,7 +272,7 @@ html.js .item.in {
   to { opacity: 1; transform: translate3d(0, 0, 0); }
 }
 @keyframes marquee {
-  to { transform: translateX(-50%); }
+  to { transform: translate3d(-25%, 0, 0); }
 }
 
 @media (min-width: 720px) {
