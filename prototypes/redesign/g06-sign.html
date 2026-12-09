@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>עברית · shtetl sign</title>
+<link rel="stylesheet" href="base.css">
+<style>
+  body { background: #2b1f16; background-image: repeating-linear-gradient(90deg, rgba(255,255,255,.03) 0 2px, transparent 2px 9px), linear-gradient(180deg, #3a2a1c, #241a12); color: #2f271d; }
+  .wrap { max-width: 520px; margin: 0 auto; padding: 18px 12px 30px; min-height: 100vh; }
+  .sign { position: relative; margin-top: 26px; padding: 20px 16px 26px; background: #e0cba5; border: 10px solid #5a3f2a; box-shadow: 0 14px 30px rgba(0,0,0,.45), inset 0 0 0 2px rgba(90,63,42,.35); transform-origin: 50% -20px; animation: sway 7s ease-in-out infinite; }
+  .sign::before, .sign::after { content: ''; position: absolute; top: 8px; width: 10px; height: 10px; border-radius: 50%; background: #3a2a1c; box-shadow: inset 0 1px 2px rgba(255,255,255,.35); }
+  .sign::before { left: 10px; }
+  .sign::after { right: 10px; }
+  .chains { position: absolute; top: -26px; left: 24px; right: 24px; height: 26px; background: repeating-linear-gradient(90deg, transparent 0 44%, #7a6a55 44% 56%, transparent 56%); opacity: .7; }
+  .kicker { font-family: 'Oswald', sans-serif; font-size: 10px; letter-spacing: .26em; text-transform: uppercase; color: #6a5a45; }
+  .word { margin: 8px 0 4px; font-size: clamp(92px, 28vw, 140px); line-height: .72; color: #2f271d; text-shadow: 1px 2px 0 rgba(90,63,42,.25); }
+  .list { margin-top: 14px; border-top: 3px solid #5a3f2a; }
+  .row { display: flex; align-items: center; gap: 12px; min-height: 62px; padding: 12px 0; border-bottom: 2px solid rgba(90,63,42,.45); transition: color .2s, padding-left .2s; }
+  .row:active, .row:hover { color: #8c3b2e; padding-left: 8px; }
+  .n { font-family: 'Cardo', serif; font-size: 14px; color: #6a5a45; }
+  .name { font-family: 'Oswald', sans-serif; font-size: 22px; font-weight: 500; text-transform: uppercase; }
+  .arrow { margin-left: auto; font-size: 20px; }
+  .foot { margin-top: 16px; font-family: 'Oswald', sans-serif; font-size: 10px; letter-spacing: .2em; text-transform: uppercase; color: #6a5a45; }
+  @keyframes sway { 0%,100% { transform: rotate(-.5deg); } 50% { transform: rotate(.6deg); } }
+  @media (min-width: 700px) { .wrap { min-height: auto; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="sign">
+    <div class="chains"></div>
+    <div class="kicker">Вывеска · 4 тренажёра</div>
+    <div class="word heb">עברית</div>
+    <main class="list">
+      <a class="row" href="https://goyzl0p.github.io/alphabet_trainer/"><span class="n">01</span><span class="name">Алфавит</span><span class="arrow">→</span></a>
+      <a class="row" href="https://goyzl0p.github.io/hebrew_words/"><span class="n">02</span><span class="name">576 слов</span><span class="arrow">→</span></a>
+      <a class="row" href="https://goyzl0p.github.io/pronouns_trainer/"><span class="n">03</span><span class="name">Местоимения</span><span class="arrow">→</span></a>
+      <a class="row" href="https://goyzl0p.github.io/hebrew_reading/"><span class="n">04</span><span class="name">Чтение</span><span class="arrow">→</span></a>
+    </main>
+    <footer class="foot">Офлайн · без сборки</footer>
+  </div>
+</div>
+</body>
+</html>
