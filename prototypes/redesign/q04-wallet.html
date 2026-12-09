@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>עברית · wallet</title>
+<link rel="stylesheet" href="base.css">
+<style>
+  body { background: #f2f2f7; color: #000; font-family: -apple-system, 'SF Pro Text', 'Manrope', sans-serif; }
+  .shell { max-width: 480px; margin: 0 auto; padding: 18px 16px 40px; min-height: 100vh; }
+  .status { display: flex; justify-content: space-between; font-family: 'IBM Plex Mono', monospace; font-size: 9px; color: #8e8e93; }
+  .head { margin-top: 12px; display: flex; justify-content: space-between; align-items: baseline; }
+  .head h1 { margin: 0; font-size: 28px; font-weight: 700; letter-spacing: -.02em; }
+  .head span { color: #007aff; font-size: 13px; }
+  .stack { margin-top: 20px; display: flex; flex-direction: column; }
+  .pass { position: relative; display: flex; flex-direction: column; justify-content: space-between; min-height: 132px; padding: 16px; border-radius: 18px; color: #fff; box-shadow: 0 8px 20px rgba(0,0,0,.18); transition: transform .25s, margin .25s, box-shadow .25s; margin-top: -22px; }
+  .pass:first-child { margin-top: 0; }
+  .pass:hover, .pass:active { transform: translateY(-6px); box-shadow: 0 18px 34px rgba(0,0,0,.24); z-index: 2; }
+  .p1 { background: linear-gradient(135deg, #007aff, #5e5ce6); }
+  .p2 { background: linear-gradient(135deg, #30b0c7, #30d158); }
+  .p3 { background: linear-gradient(135deg, #ff9f0a, #ff375f); }
+  .p4 { background: linear-gradient(135deg, #bf5af2, #5e5ce6); }
+  .top { display: flex; justify-content: space-between; font-family: 'IBM Plex Mono', monospace; font-size: 8px; letter-spacing: .14em; text-transform: uppercase; opacity: .8; }
+  .word { font-family: 'Heebo', sans-serif; font-size: 46px; font-weight: 700; line-height: .9; letter-spacing: -.02em; }
+  .row { display: flex; align-items: baseline; gap: 10px; }
+  .name { font-size: 17px; font-weight: 700; }
+  .n { margin-left: auto; font-family: 'IBM Plex Mono', monospace; font-size: 9px; opacity: .75; }
+  .foot { margin-top: 18px; text-align: center; font-family: 'IBM Plex Mono', monospace; font-size: 8px; letter-spacing: .14em; text-transform: uppercase; color: #8e8e93; }
+  @media (min-width: 720px) { body { padding: 30px 0; } .shell { min-height: auto; background: #fff; border-radius: 30px; padding: 20px 18px 24px; box-shadow: 0 30px 70px rgba(0,0,0,.1); } }
+</style>
+</head>
+<body>
+<div class="shell">
+  <div class="status"><span>Hebrew</span><span>04</span></div>
+  <div class="head"><h1>Wallet</h1><span>4 пропуска</span></div>
+  <main class="stack">
+    <div class="pass p1"><div class="top"><span>עברית</span><span>04</span></div><div class="word heb">עברית</div><div class="top"><span>4 модуля · офлайн</span><span>2026</span></div></div>
+    <a class="pass p2" href="https://goyzl0p.github.io/alphabet_trainer/"><div class="top"><span>Модуль 01</span><span>א</span></div><div class="row"><span class="name">Алфавит</span><span class="n">→</span></div></a>
+    <a class="pass p3" href="https://goyzl0p.github.io/hebrew_words/"><div class="top"><span>Модуль 02</span><span>ב</span></div><div class="row"><span class="name">576 слов</span><span class="n">→</span></div></a>
+    <a class="pass p4" href="https://goyzl0p.github.io/pronouns_trainer/"><div class="top"><span>Модуль 03</span><span>ה</span></div><div class="row"><span class="name">Местоимения</span><span class="n">→</span></div></a>
+    <a class="pass p1" href="https://goyzl0p.github.io/hebrew_reading/"><div class="top"><span>Модуль 04</span><span>ק</span></div><div class="row"><span class="name">Чтение</span><span class="n">→</span></div></a>
+  </main>
+  <footer class="foot">Офлайн · без сборки</footer>
+</div>
+</body>
+</html>

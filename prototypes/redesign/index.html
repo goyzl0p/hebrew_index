@@ -3,42 +3,44 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>עברית · product variants</title>
+<title>עברית · apple variants</title>
 <link rel="stylesheet" href="base.css">
 <style>
-  body { background: #eef1f5; color: #0f1720; }
-  .wrap { max-width: 560px; margin: 0 auto; padding: 26px 16px 40px; min-height: 100vh; }
-  .kicker { font-family: 'IBM Plex Mono', monospace; font-size: 9px; letter-spacing: .18em; text-transform: uppercase; color: #7b8794; }
-  h1 { margin: 10px 0 6px; font-family: 'Heebo', sans-serif; font-size: clamp(68px, 20vw, 96px); font-weight: 700; line-height: .82; letter-spacing: -.03em; }
-  .lead { font-size: 12px; color: #7b8794; line-height: 1.5; margin: 0 0 6px; }
-  .base { display: inline-block; margin-bottom: 18px; font-family: 'IBM Plex Mono', monospace; font-size: 9px; letter-spacing: .12em; text-transform: uppercase; color: #2b6cff; }
-  .list { display: flex; flex-direction: column; border-top: 1px solid rgba(15,23,32,.12); }
-  .item { display: grid; grid-template-columns: 26px 1fr auto; gap: 10px; align-items: baseline; padding: 15px 2px; border-bottom: 1px solid rgba(15,23,32,.1); }
-  .item:active .name, .item:hover .name { color: #2b6cff; }
-  .num { font-family: 'IBM Plex Mono', monospace; font-size: 9px; color: #7b8794; }
-  .name { font-size: 18px; font-weight: 700; transition: color .2s; }
-  .arrow { color: #2b6cff; }
-  .foot { margin-top: 20px; font-family: 'IBM Plex Mono', monospace; font-size: 9px; letter-spacing: .14em; text-transform: uppercase; color: #7b8794; }
-  @media (min-width: 720px) { body { padding: 30px 0; } .wrap { min-height: auto; } }
+  body { background: #f2f2f7; color: #000; font-family: -apple-system, 'SF Pro Text', 'Manrope', sans-serif; }
+  .wrap { max-width: 480px; margin: 0 auto; padding: 18px 16px 40px; min-height: 100vh; }
+  .status { display: flex; justify-content: space-between; font-family: 'IBM Plex Mono', monospace; font-size: 9px; color: #8e8e93; }
+  h1 { margin: 14px 0 2px; font-family: 'Heebo', sans-serif; font-size: clamp(64px, 20vw, 88px); font-weight: 700; line-height: .82; letter-spacing: -.03em; }
+  .lead { font-size: 13px; color: #8e8e93; margin: 0 0 6px; }
+  .base { display: inline-block; margin-bottom: 16px; color: #007aff; font-size: 12px; font-weight: 600; }
+  .group { border-radius: 16px; background: #fff; overflow: hidden; }
+  .row { display: grid; grid-template-columns: 30px 1fr auto; gap: 10px; align-items: center; min-height: 54px; padding: 8px 14px; border-bottom: 1px solid #e5e5ea; }
+  .row:last-child { border-bottom: 0; }
+  .row:active, .row:hover { background: #f2f2f7; }
+  .n { font-family: 'IBM Plex Mono', monospace; font-size: 9px; color: #8e8e93; }
+  .name { font-size: 15px; font-weight: 600; }
+  .chev { color: #c7c7cc; font-size: 17px; }
+  .foot { margin-top: 18px; text-align: center; font-family: 'IBM Plex Mono', monospace; font-size: 8px; letter-spacing: .14em; text-transform: uppercase; color: #8e8e93; }
+  @media (min-width: 720px) { body { padding: 30px 0; } .wrap { min-height: auto; background: #fff; border-radius: 30px; padding: 22px 18px 26px; box-shadow: 0 30px 70px rgba(0,0,0,.1); } }
 </style>
 </head>
 <body>
 <div class="wrap">
-  <div class="kicker">Hebrew · modules</div>
+  <div class="status"><span>Hebrew</span><span>04</span></div>
   <h1 class="heb">עברית</h1>
-  <p class="lead">Десять вариантов на базе Product. Мобильный вид сначала.</p>
-  <a class="base" href="h10-product.html">← база: h10 Product</a>
-  <div class="list">
-    <a class="item" href="p01-bento.html"><span class="num">01</span><span class="name">Bento</span><span class="arrow">→</span></a>
-    <a class="item" href="p02-glass.html"><span class="num">02</span><span class="name">Glass</span><span class="arrow">→</span></a>
-    <a class="item" href="p03-dark.html"><span class="num">03</span><span class="name">Dark product</span><span class="arrow">→</span></a>
-    <a class="item" href="p04-editorial.html"><span class="num">04</span><span class="name">Editorial</span><span class="arrow">→</span></a>
-    <a class="item" href="p05-ios.html"><span class="num">05</span><span class="name">iOS</span><span class="arrow">→</span></a>
-    <a class="item" href="p06-bento-dark.html"><span class="num">06</span><span class="name">Bento dark</span><span class="arrow">→</span></a>
-    <a class="item" href="p07-colorblock.html"><span class="num">07</span><span class="name">Color block</span><span class="arrow">→</span></a>
-    <a class="item" href="p08-layers.html"><span class="num">08</span><span class="name">Layers</span><span class="arrow">→</span></a>
-    <a class="item" href="p09-mesh.html"><span class="num">09</span><span class="name">Motion mesh</span><span class="arrow">→</span></a>
-    <a class="item" href="p10-mono.html"><span class="num">10</span><span class="name">Minimal mono</span><span class="arrow">→</span></a>
+  <p class="lead">Десять вариантов в духе Apple. Мобильный вид сначала.</p>
+  <a class="base" href="p05-ios.html">← база: p05 iOS</a>
+  <div class="group">
+    <a class="row" href="q01-large-title.html"><span class="n">01</span><span class="name">Large title</span><span class="chev">›</span></a>
+    <a class="row" href="q02-widgets.html"><span class="n">02</span><span class="name">Widgets</span><span class="chev">›</span></a>
+    <a class="row" href="q03-lock.html"><span class="n">03</span><span class="name">Lock Screen</span><span class="chev">›</span></a>
+    <a class="row" href="q04-wallet.html"><span class="n">04</span><span class="name">Wallet</span><span class="chev">›</span></a>
+    <a class="row" href="q05-appstore.html"><span class="n">05</span><span class="name">App Store</span><span class="chev">›</span></a>
+    <a class="row" href="q05-appstore.html"><span class="n">05</span><span class="name">App Store</span><span class="chev">›</span></a>
+    <a class="row" href="q06-settings.html"><span class="n">06</span><span class="name">Settings</span><span class="chev">›</span></a>
+    <a class="row" href="q07-control.html"><span class="n">07</span><span class="name">Control Center</span><span class="chev">›</span></a>
+    <a class="row" href="q08-activity.html"><span class="n">08</span><span class="name">Activity</span><span class="chev">›</span></a>
+    <a class="row" href="q09-spotlight.html"><span class="n">09</span><span class="name">Spotlight</span><span class="chev">›</span></a>
+    <a class="row" href="q10-nowplaying.html"><span class="n">10</span><span class="name">Now Playing</span><span class="chev">›</span></a>
   </div>
   <div class="foot">4 модуля · офлайн</div>
 </div>
