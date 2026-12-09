@@ -3,43 +3,41 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>עברית · apple variants</title>
+<title>עברית · israeli variants</title>
 <link rel="stylesheet" href="base.css">
 <style>
-  body { background: #f2f2f7; color: #000; font-family: -apple-system, 'SF Pro Text', 'Manrope', sans-serif; }
-  .wrap { max-width: 480px; margin: 0 auto; padding: 18px 16px 40px; min-height: 100vh; }
-  .status { display: flex; justify-content: space-between; font-family: 'IBM Plex Mono', monospace; font-size: 9px; color: #8e8e93; }
-  h1 { margin: 14px 0 2px; font-family: 'Heebo', sans-serif; font-size: clamp(64px, 20vw, 88px); font-weight: 700; line-height: .82; letter-spacing: -.03em; }
-  .lead { font-size: 13px; color: #8e8e93; margin: 0 0 6px; }
-  .bases { display: flex; gap: 12px; margin-bottom: 16px; }
-  .bases a { color: #007aff; font-size: 12px; font-weight: 600; }
-  .group { border-radius: 16px; background: #fff; overflow: hidden; }
-  .row { display: grid; grid-template-columns: 30px 1fr auto; gap: 10px; align-items: center; min-height: 54px; padding: 8px 14px; border-bottom: 1px solid #e5e5ea; transition: background .15s; }
-  .row:last-child { border-bottom: 0; }
-  .row:active, .row:hover { background: #f2f2f7; }
-  .n { font-family: 'IBM Plex Mono', monospace; font-size: 9px; color: #8e8e93; }
-  .name { font-size: 15px; font-weight: 600; }
-  .chev { color: #c7c7cc; font-size: 17px; }
-  @media (min-width: 720px) { body { padding: 30px 0; } .wrap { min-height: auto; background: #fff; border-radius: 30px; padding: 22px 18px 26px; box-shadow: 0 30px 70px rgba(0,0,0,.1); } }
+  body { background: #f4efe6; color: #111; font-family: 'Rubik', -apple-system, sans-serif; }
+  .wrap { max-width: 480px; margin: 0 auto; padding: 22px 16px 40px; min-height: 100vh; }
+  .kicker { display: flex; justify-content: space-between; font-family: 'IBM Plex Mono', monospace; font-size: 9px; letter-spacing: .2em; text-transform: uppercase; color: #1f6f8b; }
+  h1 { margin: 14px 0 4px; font-family: 'Frank Ruhl Libre', serif; font-size: clamp(72px, 22vw, 104px); font-weight: 700; line-height: .78; letter-spacing: -.02em; color: #111; }
+  .lead { font-size: 13px; color: #6a5a45; margin: 0 0 6px; }
+  .base { display: inline-block; margin-bottom: 16px; color: #e4572e; font-size: 12px; font-weight: 600; }
+  .group { border-top: 1px solid #111; }
+  .row { display: grid; grid-template-columns: 28px 1fr auto; gap: 10px; align-items: center; min-height: 54px; padding: 8px 2px; border-bottom: 1px solid #d8cdb9; }
+  .row:active .name, .row:hover .name { color: #e4572e; }
+  .n { font-family: 'IBM Plex Mono', monospace; font-size: 9px; color: #6a5a45; }
+  .name { font-size: 16px; font-weight: 500; transition: color .2s; }
+  .chev { color: #e4572e; }
+  @media (min-width: 720px) { body { padding: 30px 0; } .wrap { min-height: auto; background: #fff; border-radius: 30px; padding: 22px 20px 26px; box-shadow: 0 30px 70px rgba(0,0,0,.1); } }
 </style>
 </head>
 <body>
 <div class="wrap">
-  <div class="status"><span>Hebrew</span><span>04</span></div>
+  <div class="kicker"><span>Israel · 04</span><span>עברית</span></div>
   <h1 class="heb">עברית</h1>
-  <p class="lead">Десять вариантов на базе Large title и Settings. Мобильный вид сначала.</p>
-  <div class="bases"><a href="q01-large-title.html">← q01 Large</a><a href="q06-settings.html">← q06 Settings</a></div>
+  <p class="lead">Десять вариантов раскрывающегося списка с израильской культурой.</p>
+  <a class="base" href="r07-expand.html">← база: r07 Expandable</a>
   <div class="group">
-    <a class="row" href="r01-large.html"><span class="n">01</span><span class="name">Large title</span><span class="chev">›</span></a>
-    <a class="row" href="r02-settings.html"><span class="n">02</span><span class="name">Settings</span><span class="chev">›</span></a>
-    <a class="row" href="r03-search.html"><span class="n">03</span><span class="name">Search</span><span class="chev">›</span></a>
-    <a class="row" href="r04-profile.html"><span class="n">04</span><span class="name">Profile</span><span class="chev">›</span></a>
-    <a class="row" href="r05-segmented.html"><span class="n">05</span><span class="name">Segmented</span><span class="chev">›</span></a>
-    <a class="row" href="r06-carousel.html"><span class="n">06</span><span class="name">Carousel</span><span class="chev">›</span></a>
-    <a class="row" href="r07-expand.html"><span class="n">07</span><span class="name">Expandable</span><span class="chev">›</span></a>
-    <a class="row" href="r08-sticky.html"><span class="n">08</span><span class="name">Sticky header</span><span class="chev">›</span></a>
-    <a class="row" href="r09-cards.html"><span class="n">09</span><span class="name">Cards</span><span class="chev">›</span></a>
-    <a class="row" href="r10-dark.html"><span class="n">10</span><span class="name">Dark</span><span class="chev">›</span></a>
+    <a class="row" href="s01-telaviv.html"><span class="n">01</span><span class="name">Tel Aviv</span><span class="chev">›</span></a>
+    <a class="row" href="s02-jaffa.html"><span class="n">02</span><span class="name">Jaffa</span><span class="chev">›</span></a>
+    <a class="row" href="s03-mediterranean.html"><span class="n">03</span><span class="name">Mediterranean</span><span class="chev">›</span></a>
+    <a class="row" href="s04-negev.html"><span class="n">04</span><span class="name">Negev</span><span class="chev">›</span></a>
+    <a class="row" href="s05-kibbutz.html"><span class="n">05</span><span class="name">Kibbutz</span><span class="chev">›</span></a>
+    <a class="row" href="s06-bauhaus.html"><span class="n">06</span><span class="name">Bauhaus</span><span class="chev">›</span></a>
+    <a class="row" href="s07-pomegranate.html"><span class="n">07</span><span class="name">Pomegranate</span><span class="chev">›</span></a>
+    <a class="row" href="s08-poster.html"><span class="n">08</span><span class="name">Poster</span><span class="chev">›</span></a>
+    <a class="row" href="s09-modern.html"><span class="n">09</span><span class="name">Modern Hebrew</span><span class="chev">›</span></a>
+    <a class="row" href="s10-olive.html"><span class="n">10</span><span class="name">Olive</span><span class="chev">›</span></a>
   </div>
 </div>
 </body>
