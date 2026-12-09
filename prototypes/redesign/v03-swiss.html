@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>עברית · swiss list</title>
+<link rel="stylesheet" href="base.css">
+<style>
+  body { background: #f7f2e9; color: #1c1a17; }
+  .shell { max-width: 880px; margin: 0 auto; padding: 48px 28px 64px; }
+  .top { display: flex; align-items: flex-end; justify-content: space-between; gap: 24px; padding-bottom: 18px; border-bottom: 2px solid #1c1a17; }
+  .word { font-size: clamp(66px, 13vw, 132px); line-height: .8; color: #c8654d; }
+  .top .meta { color: #6a5a45; text-align: right; }
+  .list { margin-top: 6px; }
+  .row { display: grid; grid-template-columns: 42px 1fr auto; gap: 16px; align-items: baseline; padding: 22px 4px; border-bottom: 1px solid #d9cbb5; transition: padding-left .25s, color .2s; }
+  .row:hover { padding-left: 14px; color: #c8654d; }
+  .row:hover .arrow { transform: translateX(6px); }
+  .num { font-size: 12px; font-weight: 800; color: #8a7d68; }
+  .name { font-size: clamp(24px, 4vw, 34px); font-weight: 800; letter-spacing: -.02em; }
+  .arrow { font-size: 22px; color: #c8654d; transition: transform .2s; }
+  .foot { margin-top: 26px; font-size: 12px; color: #8a7d68; }
+  @media (max-width: 560px) {
+    .shell { padding: 28px 16px 48px; }
+    .row { grid-template-columns: 32px 1fr auto; gap: 10px; }
+  }
+</style>
+</head>
+<body>
+<div class="shell">
+  <header class="top">
+    <div class="word heb">עברית</div>
+    <div class="meta">4 тренажёра<br>офлайн</div>
+  </header>
+  <main class="list">
+    <a class="row" href="https://goyzl0p.github.io/alphabet_trainer/"><span class="num">01</span><span class="name">Алфавит</span><span class="arrow">→</span></a>
+    <a class="row" href="https://goyzl0p.github.io/hebrew_words/"><span class="num">02</span><span class="name">576 слов</span><span class="arrow">→</span></a>
+    <a class="row" href="https://goyzl0p.github.io/pronouns_trainer/"><span class="num">03</span><span class="name">Местоимения</span><span class="arrow">→</span></a>
+    <a class="row" href="https://goyzl0p.github.io/hebrew_reading/"><span class="num">04</span><span class="name">Чтение</span><span class="arrow">→</span></a>
+  </main>
+  <footer class="foot">Выбери, что тренировать</footer>
+</div>
+</body>
+</html>

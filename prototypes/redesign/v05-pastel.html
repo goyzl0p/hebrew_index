@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>עברית · pastel soft</title>
+<link rel="stylesheet" href="base.css">
+<style>
+  body { background: linear-gradient(135deg, #fdf3e7 0%, #f7e3d8 40%, #e8f0e4 100%); color: #3d3528; overflow-x: hidden; }
+  body::before, body::after { content: ''; position: fixed; width: 46vw; height: 46vw; border-radius: 50%; filter: blur(60px); opacity: .55; pointer-events: none; z-index: 0; }
+  body::before { background: #f3c9b3; top: -12vw; right: -8vw; animation: drift 16s ease-in-out infinite; }
+  body::after { background: #cfe2c4; bottom: -16vw; left: -10vw; animation: drift 20s ease-in-out infinite reverse; }
+  .shell { position: relative; z-index: 1; max-width: 900px; margin: 0 auto; padding: 56px 24px 64px; }
+  .hero { text-align: center; }
+  .word { font-size: clamp(80px, 16vw, 150px); line-height: .8; color: #c8654d; }
+  .meta { margin-top: 10px; color: #8a7d68; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 34px; }
+  .card { display: flex; align-items: center; gap: 16px; padding: 20px; border-radius: 28px; background: rgba(255,255,255,.55); border: 1px solid rgba(255,255,255,.85); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); box-shadow: 0 18px 40px rgba(150,110,60,.12); transition: transform .25s, box-shadow .25s; }
+  .card:hover { transform: translateY(-5px) scale(1.01); box-shadow: 0 26px 50px rgba(150,110,60,.18); }
+  .icon { display: grid; place-items: center; width: 54px; height: 54px; border-radius: 50%; flex: 0 0 auto; font-family: 'Cardo', serif; font-size: 28px; }
+  .i1 { background: #f6d7c4; color: #a94f3c; }
+  .i2 { background: #d8e8ec; color: #236571; }
+  .i3 { background: #dce8d2; color: #4f6e38; }
+  .i4 { background: #f3e3bd; color: #8a6a16; }
+  .name { font-size: 18px; font-weight: 800; }
+  .n { display: block; margin-top: 2px; font-size: 10px; font-weight: 800; letter-spacing: .14em; color: #8a7d68; }
+  .foot { margin-top: 30px; text-align: center; font-size: 12px; color: #8a7d68; }
+  @keyframes drift { 50% { transform: translate(3vw, 4vw) scale(1.08); } }
+  @media (max-width: 640px) {
+    .shell { padding: 34px 16px 48px; }
+    .grid { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+<div class="shell">
+  <header class="hero">
+    <div class="word heb">עברית</div>
+    <div class="meta">4 тренажёра · офлайн</div>
+  </header>
+  <main class="grid">
+    <a class="card" href="https://goyzl0p.github.io/alphabet_trainer/"><span class="icon i1 heb">א</span><span><span class="name">Алфавит</span><span class="n">01</span></span></a>
+    <a class="card" href="https://goyzl0p.github.io/hebrew_words/"><span class="icon i2 heb">ב</span><span><span class="name">576 слов</span><span class="n">02</span></span></a>
+    <a class="card" href="https://goyzl0p.github.io/pronouns_trainer/"><span class="icon i3 heb">ה</span><span><span class="name">Местоимения</span><span class="n">03</span></span></a>
+    <a class="card" href="https://goyzl0p.github.io/hebrew_reading/"><span class="icon i4 heb">ק</span><span><span class="name">Чтение</span><span class="n">04</span></span></a>
+  </main>
+  <footer class="foot">Выбери, что тренировать</footer>
+</div>
+</body>
+</html>
