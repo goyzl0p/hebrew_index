@@ -3,7 +3,7 @@ html[data-theme="dark"] { --mock: #241e18; }
 
 .app .word { font-size: clamp(56px, 18vw, 84px); line-height: .82; }
 .app .subtitle { text-align: right; }
-.app .band { margin-bottom: 16px; }
+.app .band { display: none; }
 .stage { padding: 0 16px 40px; }
 
 .mock-card {
@@ -28,7 +28,8 @@ html[data-theme="dark"] { --mock: #241e18; }
 }
 .mini-stats b {
   display: block;
-  font-family: 'Frank Ruhl Libre', serif;
+  font-family: 'Rubik', sans-serif;
+  font-variant-numeric: tabular-nums;
   font-size: 18px;
   font-weight: 700;
 }
