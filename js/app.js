@@ -10,7 +10,7 @@
   var I18N = {
     ru: {
       appTitle: 'Иврит · Тренажёры',
-      subtitle: 'Выбери, что тренировать',
+      subtitle: 'Тренажёры',
       alphabetName: 'Алфавит',
       alphabetDesc: 'Имена букв, звуки, никуд и софитные формы',
       wordsName: '576 слов',
@@ -25,7 +25,7 @@
     },
     en: {
       appTitle: 'Hebrew · Trainers',
-      subtitle: 'Choose what to practice',
+      subtitle: 'Trainers',
       alphabetName: 'Alphabet',
       alphabetDesc: 'Letter names, sounds, niqqud and final forms',
       wordsName: '576 words',
@@ -97,7 +97,7 @@
     currentTheme = theme === 'dark' ? 'dark' : 'light';
     root.setAttribute('data-theme', currentTheme);
     var meta = document.querySelector('meta[name="theme-color"]');
-    if (meta) meta.setAttribute('content', currentTheme === 'dark' ? '#16120f' : '#f5ede0');
+    if (meta) meta.setAttribute('content', currentTheme === 'dark' ? '#16120f' : '#f4efe6');
     if (persist) {
       try { localStorage.setItem(LS_THEME, currentTheme); } catch (e) {}
     }
@@ -111,6 +111,21 @@
   flagBtns.forEach(function (b) {
     b.addEventListener('click', function () { setLang(b.dataset.lang); });
   });
+
+  var items = Array.prototype.slice.call(document.querySelectorAll('.item'));
+  if (items.length) {
+    items.forEach(function (el) { el.classList.add('pre'); });
+    if ('IntersectionObserver' in window) {
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+        });
+      }, { threshold: 0.2 });
+      items.forEach(function (el) { io.observe(el); });
+    } else {
+      items.forEach(function (el) { el.classList.add('in'); });
+    }
+  }
 
   applyTheme(currentTheme, false);
   applyLanguage();
