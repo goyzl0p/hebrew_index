@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>עברית · stained glass</title>
+<link rel="stylesheet" href="base.css">
+<style>
+  body { background: #0b0e15; color: #f0e6d2; overflow-x: hidden; }
+  .panels { position: fixed; top: 0; left: 0; right: 0; height: 58vh; display: grid; grid-template-columns: repeat(4, 1fr); gap: 3px; opacity: .55; pointer-events: none; }
+  .panel { position: relative; overflow: hidden; }
+  .p1 { background: linear-gradient(180deg, #1e3a8a, #14264f); }
+  .p2 { background: linear-gradient(180deg, #1f5f4b, #123b2f); }
+  .p3 { background: linear-gradient(180deg, #7a2e3a, #4a1c24); }
+  .p4 { background: linear-gradient(180deg, #a9762e, #6a4619); }
+  .light { position: absolute; top: -20%; left: -40%; width: 60%; height: 140%; background: linear-gradient(90deg, transparent, rgba(255,246,226,.22), transparent); transform: rotate(18deg); animation: sweep 12s linear infinite; }
+  .shell { position: relative; z-index: 1; max-width: 480px; margin: 0 auto; padding: 46px 20px 40px; min-height: 100vh; }
+  .kicker { font-family: 'IBM Plex Mono', monospace; font-size: 9px; letter-spacing: .26em; text-transform: uppercase; color: #cbb894; }
+  .word { margin: 18px 0 12px; font-size: clamp(96px, 28vw, 136px); line-height: .76; color: #fff6e2; text-shadow: 0 0 30px rgba(255,246,226,.18); }
+  .list { margin-top: 8px; display: flex; flex-direction: column; gap: 8px; }
+  .row { display: flex; align-items: baseline; gap: 12px; min-height: 60px; padding: 14px 16px; border-radius: 14px; background: rgba(255,255,255,.055); border: 1px solid rgba(255,255,255,.13); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); transition: background .2s, border-color .2s; }
+  .row:active, .row:hover { background: rgba(255,255,255,.09); border-color: rgba(255,246,226,.35); }
+  .n { font-family: 'IBM Plex Mono', monospace; font-size: 10px; color: #a99a84; }
+  .name { font-size: 21px; font-weight: 500; }
+  .arrow { margin-left: auto; font-family: 'Cardo', serif; color: #d8b06a; }
+  .foot { margin-top: 18px; font-family: 'IBM Plex Mono', monospace; font-size: 9px; letter-spacing: .18em; text-transform: uppercase; color: #a99a84; }
+  @keyframes sweep { from { left: -60%; } to { left: 140%; } }
+  @media (min-width: 700px) { body { padding: 30px 0; } .shell { min-height: auto; } .panels { height: 100vh; } }
+</style>
+</head>
+<body>
+<div class="panels"><div class="panel p1"><span class="light"></span></div><div class="panel p2"></div><div class="panel p3"><span class="light" style="animation-delay:-4s"></span></div><div class="panel p4"></div></div>
+<div class="shell">
+  <div class="kicker">Витраж · четыре тренажёра</div>
+  <div class="word heb">עברית</div>
+  <main class="list">
+    <a class="row" href="https://goyzl0p.github.io/alphabet_trainer/"><span class="n">01</span><span class="name">Алфавит</span><span class="arrow">→</span></a>
+    <a class="row" href="https://goyzl0p.github.io/hebrew_words/"><span class="n">02</span><span class="name">576 слов</span><span class="arrow">→</span></a>
+    <a class="row" href="https://goyzl0p.github.io/pronouns_trainer/"><span class="n">03</span><span class="name">Местоимения</span><span class="arrow">→</span></a>
+    <a class="row" href="https://goyzl0p.github.io/hebrew_reading/"><span class="n">04</span><span class="name">Чтение</span><span class="arrow">→</span></a>
+  </main>
+  <footer class="foot">Офлайн · без сборки</footer>
+</div>
+</body>
+</html>
